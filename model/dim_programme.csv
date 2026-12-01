@@ -1,0 +1,11 @@
+programme_key,programme_name,school_key,level,annual_fee_kes
+P01,BSc Computer Science,COMP,Degree,120000
+P02,BSc Information Technology,COMP,Degree,115000
+P03,Diploma in IT,COMP,Diploma,70000
+P04,BCom,BUS,Degree,110000
+P05,BBA,BUS,Degree,110000
+P06,MBA,BUS,Masters,160000
+P07,BSc Nursing,HSC,Degree,180000
+P08,BPharm,HSC,Degree,190000
+P09,BEd Arts,EDU,Degree,95000
+P10,BSc Statistics,PAS,Degree,105000
